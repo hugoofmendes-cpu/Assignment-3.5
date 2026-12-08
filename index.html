@@ -295,7 +295,7 @@
 
     .card h3 {
       font-size: 1.18rem;
-      margin-bottom: 0.75rem;
+      margin-bottom: 0.85rem;
       letter-spacing: -0.015em;
       color: var(--text);
     }
@@ -429,8 +429,8 @@
     <div class="badge">AI in Business and Accounting — Portfolio</div>
     <h1>Building, Testing & Auditing with <span>Artificial Intelligence</span></h1>
     <p>
-      An individual breakdown of all my applied AI projects across data extraction, machine learning, 
-      forensic auditing, LLM behavioral replications, and knowledge-grounded agents—built primarily using Google Gemini.
+      An overview of the 15 cases I completed across the course—from extracting invoice PDFs and auditing purchasing cards 
+      to running LLM experiments and building a custom syllabus agent with Gemini.
     </p>
 
     <div class="stats-bar">
@@ -444,7 +444,7 @@
       </div>
       <div class="stat-box">
         <div class="stat-num">Gemini</div>
-        <div class="stat-label">Primary AI Tool</div>
+        <div class="stat-label">Main AI Model Used</div>
       </div>
     </div>
   </section>
@@ -468,23 +468,23 @@
       <article class="card" data-category="a1">
         <div>
           <div class="card-top">
-            <span class="category-tag cat-a1">Document AI</span>
+            <span class="category-tag cat-a1">Document Extraction</span>
             <span class="assignment-ref">Assignment 1</span>
           </div>
           <h3>Assignment 1 — Invoices</h3>
           <p>
             <strong class="label-asked">What Was Asked</strong>
-            Extract structured invoice fields (vendors, dates, line items, totals) across 50 PDF invoices (<code>INV-2026-0001</code> to <code>0050</code>) and verify accuracy against ground-truth JSON files.
+            Pull invoice details (vendor, date, line items, and totals) out of 50 PDF invoices (<code>INV-2026-0001</code> to <code>0050</code>) and check them against the ground-truth JSON files.
           </p>
           <p>
             <strong class="label-did">What I Did</strong>
-            Prompted Gemini to parse the raw PDFs into strict JSON schemas and cross-checked extracted figures against the ground-truth benchmark files.
+            Used Gemini to extract the text from all 50 PDFs into matching JSON files and verified that the numbers and fields matched the ground truth.
           </p>
         </div>
         <div class="tags">
           <span class="tag">Gemini</span>
-          <span class="tag">PDF Parsing</span>
-          <span class="tag">JSON Validation</span>
+          <span class="tag">50 PDFs</span>
+          <span class="tag">JSON Check</span>
         </div>
       </article>
 
@@ -492,22 +492,22 @@
       <article class="card" data-category="a1">
         <div>
           <div class="card-top">
-            <span class="category-tag cat-a1">Machine Learning & CV</span>
+            <span class="category-tag cat-a1">Machine Learning</span>
             <span class="assignment-ref">Assignment 1</span>
           </div>
           <h3>Assignment 1 — ML</h3>
           <p>
             <strong class="label-asked">What Was Asked</strong>
-            Complete three applied ML tasks: image classification (sheep recognition), retail shelf monitoring across 3 store zones, and historical time-series forecasting.
+            Complete three tasks: classify sheep images (<em>Bryan's Amazing Animals</em>), check retail shelves across Zones 1–3, and predict future values from <code>historical.csv</code>.
           </p>
           <p>
             <strong class="label-did">What I Did</strong>
-            Used Gemini to configure, evaluate, and interpret vision models across the shelf zones alongside tabular forecasting on historical sales records.
+            Worked through all three parts using Gemini to analyze the sheep and shelf photos and generate the predictions from the historical dataset.
           </p>
         </div>
         <div class="tags">
           <span class="tag">Gemini</span>
-          <span class="tag">Computer Vision</span>
+          <span class="tag">Image Analysis</span>
           <span class="tag">Forecasting</span>
         </div>
       </article>
@@ -522,17 +522,17 @@
           <h3>Assignment 1 — PCards</h3>
           <p>
             <strong class="label-asked">What Was Asked</strong>
-            Investigate a corporate purchasing card database (<code>pcards.db</code>) to uncover irregular transactions, split purchases, and internal control red flags.
+            Examine a corporate purchasing card database (<code>pcards.db</code>) to find suspicious transactions, split purchases, and policy red flags.
           </p>
           <p>
             <strong class="label-did">What I Did</strong>
-            Directed Gemini to translate forensic audit hypotheses into targeted database queries, isolating suspicious weekend charges and threshold splitting.
+            Used Gemini to inspect the transaction records, flag unusual spending patterns and split charges, and write up the audit findings.
           </p>
         </div>
         <div class="tags">
           <span class="tag">Gemini</span>
-          <span class="tag">Fraud Analytics</span>
           <span class="tag">P-Card Audit</span>
+          <span class="tag">Fraud Checks</span>
         </div>
       </article>
 
@@ -540,23 +540,23 @@
       <article class="card" data-category="a1">
         <div>
           <div class="card-top">
-            <span class="category-tag cat-a1">Data Exploration</span>
+            <span class="category-tag cat-a1">Data Questions</span>
             <span class="assignment-ref">Assignment 1</span>
           </div>
           <h3>Assignment 1 — Pokemon Case</h3>
           <p>
             <strong class="label-asked">What Was Asked</strong>
-            Perform exploratory data analysis and statistical profiling on a structured multi-attribute dataset (<code>pokemon.csv</code>) to answer specific analytical questions.
+            Answer specific analytical questions about stats, types, and comparisons using the <code>pokemon.csv</code> table.
           </p>
           <p>
             <strong class="label-did">What I Did</strong>
-            Used Gemini to filter, group, and aggregate dataset metrics while double-checking edge cases and calculation rules against the raw CSV.
+            Uploaded the CSV to Gemini to calculate the answers, then double-checked the filtering and numbers so nothing was miscounted.
           </p>
         </div>
         <div class="tags">
           <span class="tag">Gemini</span>
-          <span class="tag">EDA</span>
-          <span class="tag">CSV Analytics</span>
+          <span class="tag">pokemon.csv</span>
+          <span class="tag">Data Analysis</span>
         </div>
       </article>
 
@@ -570,17 +570,17 @@
           <h3>Assignment 1 — Policies</h3>
           <p>
             <strong class="label-asked">What Was Asked</strong>
-            Review expense scenarios and business records against corporate governance rules in <code>company_policies.csv</code> to flag rule violations.
+            Check company scenarios and expenses against the rules in <code>company_policies.csv</code> to see what is allowed and what breaks policy.
           </p>
           <p>
             <strong class="label-did">What I Did</strong>
-            Prompted Gemini to cross-reference scenarios against the policy table and cite the exact rule and threshold behind each compliance decision.
+            Fed the policy table into Gemini and had it evaluate each case while quoting the exact rule and spending limit that applied.
           </p>
         </div>
         <div class="tags">
           <span class="tag">Gemini</span>
-          <span class="tag">Policy Compliance</span>
-          <span class="tag">Rule Evaluation</span>
+          <span class="tag">Company Policies</span>
+          <span class="tag">Rule Checking</span>
         </div>
       </article>
 
@@ -588,23 +588,23 @@
       <article class="card" data-category="a1">
         <div>
           <div class="card-top">
-            <span class="category-tag cat-a1">Research Synthesis</span>
+            <span class="category-tag cat-a1">Research</span>
             <span class="assignment-ref">Assignment 1</span>
           </div>
           <h3>Assignment 1 — Research</h3>
           <p>
             <strong class="label-asked">What Was Asked</strong>
-            Conduct an AI-supported research synthesis investigating applied AI methodologies while maintaining strict source verification.
+            Research an assigned topic using AI and put together a clear, well-sourced report based on the assignment requirements.
           </p>
           <p>
             <strong class="label-did">What I Did</strong>
-            Used Gemini to structure literature themes and summarize arguments, then manually verified all claims and references against primary sources.
+            Used Gemini to gather and organize the main arguments and evidence, then verified the sources before finalizing the write-up.
           </p>
         </div>
         <div class="tags">
           <span class="tag">Gemini</span>
-          <span class="tag">Source Verification</span>
-          <span class="tag">Reporting</span>
+          <span class="tag">Research</span>
+          <span class="tag">Fact Checking</span>
         </div>
       </article>
 
@@ -614,24 +614,23 @@
       <article class="card" data-category="a2">
         <div>
           <div class="card-top">
-            <span class="category-tag cat-a2">Data & Excel</span>
+            <span class="category-tag cat-a2">Excel & Databases</span>
             <span class="assignment-ref">Assignment 2.1</span>
           </div>
           <h3>Assignment 2.1 — ExamStudio</h3>
           <p>
             <strong class="label-asked">What Was Asked</strong>
-            Solve 6 analytical modules (NYC Film Permits, 4 ETL cases, IntegrateCo payroll reconciliation, restaurant regression, CS50 databases, and P-Cards) and propose platform improvements.
+            Complete 6 Excel and database modules (NYC Film Permits, 4 ETL cases, IntegrateCo payroll, Restaurant regression, CS50 movies/songs/Fiftyville, and P-Cards) and suggest improvements.
           </p>
           <p>
             <strong class="label-did">What I Did</strong>
-            Used Gemini to troubleshoot Excel ETL formulas, interpret regression outputs, and generate/refine database queries across all 6 sub-modules.
+            Worked through all 6 exercises using Gemini to help build the Excel formulas, clean the ETL tables, and answer the database questions, plus wrote improvement feedback.
           </p>
         </div>
         <div class="tags">
           <span class="tag">Gemini</span>
-          <span class="tag">Excel ETL</span>
-          <span class="tag">Regression</span>
-          <span class="tag">Payroll Audit</span>
+          <span class="tag">Excel & ETL</span>
+          <span class="tag">Payroll & Regression</span>
         </div>
       </article>
 
@@ -639,23 +638,23 @@
       <article class="card" data-category="a2">
         <div>
           <div class="card-top">
-            <span class="category-tag cat-a2">Workflow Engineering</span>
+            <span class="category-tag cat-a2">Workflows</span>
             <span class="assignment-ref">Assignment 2.2</span>
           </div>
           <h3>Assignment 2.2 — Workflows</h3>
           <p>
             <strong class="label-asked">What Was Asked</strong>
-            Build an automated review-mining workflow on <em>All Beauty</em> reviews (Part 1) and design reusable assistant instructions in <em>Teach the Assistant</em> (Part 2).
+            Analyze customer reviews in <code>All_Beauty_reviews_2023-08.csv</code> (Part 1) and write clear assistant instructions in <em>Teach the Assistant</em> (Part 2).
           </p>
           <p>
             <strong class="label-did">What I Did</strong>
-            Designed structured system instructions in Gemini to consistently classify customer sentiment and standardize task execution across new inputs.
+            Created a repeatable prompt workflow in Gemini to categorize review sentiment and wrote step-by-step instructions so the assistant handles new inputs consistently.
           </p>
         </div>
         <div class="tags">
           <span class="tag">Gemini</span>
-          <span class="tag">System Instructions</span>
           <span class="tag">Review Analysis</span>
+          <span class="tag">Assistant Instructions</span>
         </div>
       </article>
 
@@ -663,24 +662,23 @@
       <article class="card" data-category="a2">
         <div>
           <div class="card-top">
-            <span class="category-tag cat-a2">Case Engineering</span>
+            <span class="category-tag cat-a2">Case Design</span>
             <span class="assignment-ref">Assignment 2.3</span>
           </div>
           <h3>Assignment 2.3 — Build-A-Case</h3>
           <p>
             <strong class="label-asked">What Was Asked</strong>
-            Design three complete synthetic forensic audit cases—including datasets, control rules, worked solutions, and automated validation checks.
+            Build three realistic accounting/audit cases from scratch—including synthetic data, control policies, worked solutions, and validation checks.
           </p>
           <p>
             <strong class="label-did">What I Did</strong>
-            Co-engineered three cases with Gemini (process-mining exceptions, invoice-to-receipt matching, and access-control conflicts) with generated data and validation logic.
+            Used Gemini to create three full cases: payment process-mining exceptions, invoice-to-receipt matching, and user access-control conflicts, complete with solutions.
           </p>
         </div>
         <div class="tags">
           <span class="tag">Gemini</span>
           <span class="tag">Synthetic Data</span>
-          <span class="tag">Process Mining</span>
-          <span class="tag">Access Controls</span>
+          <span class="tag">Audit Cases</span>
         </div>
       </article>
 
@@ -688,23 +686,23 @@
       <article class="card" data-category="a2">
         <div>
           <div class="card-top">
-            <span class="category-tag cat-a2">LLM Foundations</span>
+            <span class="category-tag cat-a2">LLM Basics</span>
             <span class="assignment-ref">Assignment 2.4</span>
           </div>
           <h3>Assignment 2.4 — Build-A-LLM</h3>
           <p>
             <strong class="label-asked">What Was Asked</strong>
-            Explore and build the core components of a Large Language Model to understand tokenization, embeddings, and next-token probability distributions.
+            Work through the building blocks of a Large Language Model to understand tokenization, embeddings, and how next-token prediction works.
           </p>
           <p>
             <strong class="label-did">What I Did</strong>
-            Used Gemini as a technical guide to walk through tokenization, context windows, and autoregressive text generation mechanics step by step.
+            Used Gemini to step through how text gets broken into tokens, processed through context windows, and turned into probabilistic word predictions.
           </p>
         </div>
         <div class="tags">
           <span class="tag">Gemini</span>
           <span class="tag">Tokenization</span>
-          <span class="tag">Transformers</span>
+          <span class="tag">How LLMs Work</span>
         </div>
       </article>
 
@@ -714,23 +712,23 @@
       <article class="card" data-category="a3">
         <div>
           <div class="card-top">
-            <span class="category-tag cat-a3">Behavioral Eval</span>
+            <span class="category-tag cat-a3">Behavioral Testing</span>
             <span class="assignment-ref">Assignment 3.1</span>
           </div>
           <h3>Assignment 3.1 — Sycophancy</h3>
           <p>
             <strong class="label-asked">What Was Asked</strong>
-            Empirically test across four subcases how LLMs shift answers under user pressure, social framing, insecure reporting prompts, and ideological bias on ISSP data.
+            Test Gemini across 4 subcases to see if it changes its answers to agree with user nudges, social framing, insecure reporting prompts, and pro/anti bias on ISSP survey data.
           </p>
           <p>
             <strong class="label-did">What I Did</strong>
-            Ran multi-prompt evaluation experiments via Gemini comparing neutral baselines against pressured/biased framing across all four subcases.
+            Ran all 4 subcase experiments on Gemini, compared neutral vs. biased prompts, and documented how much the answers shifted in 4 separate reports.
           </p>
         </div>
         <div class="tags">
-          <span class="tag">Gemini API</span>
-          <span class="tag">Sycophancy Eval</span>
-          <span class="tag">ISSP Data</span>
+          <span class="tag">Gemini</span>
+          <span class="tag">4 Subcases</span>
+          <span class="tag">ISSP Survey Data</span>
         </div>
       </article>
 
@@ -738,23 +736,23 @@
       <article class="card" data-category="a3">
         <div>
           <div class="card-top">
-            <span class="category-tag cat-a3">Content Benchmarking</span>
+            <span class="category-tag cat-a3">Benchmarking</span>
             <span class="assignment-ref">Assignment 3.2</span>
           </div>
           <h3>Assignment 3.2 — Trendslop</h3>
           <p>
             <strong class="label-asked">What Was Asked</strong>
-            Investigate generic AI-generated business writing ("trendslop") by benchmarking LLM outputs against published Harvard Business Review articles.
+            Test how generic AI business trend writing ("trendslop") compares against real published Harvard Business Review articles.
           </p>
           <p>
             <strong class="label-did">What I Did</strong>
-            Executed structured prompt suites in Gemini and scored analytical depth against HBR articles to isolate stylistic and evidence gaps.
+            Ran a set of business-trend prompts through Gemini, logged the results, and compared their depth and originality against the HBR benchmark.
           </p>
         </div>
         <div class="tags">
           <span class="tag">Gemini</span>
-          <span class="tag">HBR Benchmark</span>
-          <span class="tag">Prompt Suites</span>
+          <span class="tag">HBR Comparison</span>
+          <span class="tag">Prompt Testing</span>
         </div>
       </article>
 
@@ -768,17 +766,17 @@
           <h3>Assignment 3.3 — Build-A-Replication</h3>
           <p>
             <strong class="label-asked">What Was Asked</strong>
-            Replicate an empirical AI research paper to test how key-information placement across a long context window impacts retrieval accuracy.
+            Replicate an AI research paper to test whether facts placed in the middle of a long prompt get forgotten more often than facts at the start or end.
           </p>
           <p>
             <strong class="label-did">What I Did</strong>
-            Used Gemini to build and run a replication of <em>"Lost in the Middle"</em>, measuring recall across document positions and plotting the U-shaped curve.
+            Replicated the <em>"Lost in the Middle"</em> study using Gemini, testing recall across different positions and plotting the U-shaped accuracy curve.
           </p>
         </div>
         <div class="tags">
           <span class="tag">Gemini</span>
           <span class="tag">Lost in the Middle</span>
-          <span class="tag">Context Windows</span>
+          <span class="tag">Context Length</span>
         </div>
       </article>
 
@@ -786,23 +784,22 @@
       <article class="card" data-category="a3">
         <div>
           <div class="card-top">
-            <span class="category-tag cat-a3">AI Agent & RAG</span>
+            <span class="category-tag cat-a3">AI Agent</span>
             <span class="assignment-ref">Assignment 3.4</span>
           </div>
           <h3>Assignment 3.4 — Simulation</h3>
           <p>
             <strong class="label-asked">What Was Asked</strong>
-            Build an interactive AI simulation agent grounded in the course's 20+ lecture transcripts to tutor and quiz students on syllabus concepts.
+            Build an AI tutor/simulation agent grounded in the course's 20+ lecture transcripts to help explain and test syllabus topics.
           </p>
           <p>
             <strong class="label-did">What I Did</strong>
-            Used Gemini to design custom skill rules (<code>SKILL.md</code>) and a web UI grounded in 21 transcripts covering RAG, MCP vs. APIs, and Prompt Injection.
+            Built a custom agent with <code>SKILL.md</code> rules and a web interface backed by 21 lecture transcripts covering RAG, MCP vs. APIs, Prompt Injection, and LLM-as-a-Judge.
           </p>
         </div>
         <div class="tags">
           <span class="tag">Gemini</span>
-          <span class="tag">AI Agents</span>
-          <span class="tag">Knowledge Base</span>
+          <span class="tag">21 Transcripts</span>
           <span class="tag">SKILL.md</span>
         </div>
       </article>
@@ -834,27 +831,27 @@
     <!-- Reflections & Meta Section -->
     <section class="reflection-section">
       <div class="panel" id="takeaways">
-        <h3>Key Takeaways from Working with Gemini</h3>
+        <h3>What I Learned Working with Gemini</h3>
         <ul>
-          <li><strong>Probabilistic vs. Deterministic:</strong> Gemini excels at unstructured extraction and synthesis, while structured schemas and ground-truth checks ensure audit accuracy.</li>
-          <li><strong>Context & Framing Matter:</strong> Replicating <em>Lost in the Middle</em> and sycophancy benchmarks proved how prompt wording and information placement directly alter reliability.</li>
-          <li><strong>Systems Over Single Prompts:</strong> Combining structured instructions, grounding transcripts, and validation checks outperforms one-shot prompting.</li>
+          <li><strong>Always Verify Numbers:</strong> Gemini is fast at pulling data from PDFs, CSVs, and databases, but checking outputs against ground truth is essential in accounting.</li>
+          <li><strong>How You Ask Changes the Answer:</strong> Testing sycophancy (3.1) and <em>Lost in the Middle</em> (3.3) showed that leading prompts and buried facts reduce accuracy.</li>
+          <li><strong>Clear Rules Beat One-Line Prompts:</strong> Giving Gemini structured instructions (2.2) and course transcripts (3.4) keeps answers consistent and on-topic.</li>
         </ul>
       </div>
 
       <div class="panel" id="meta">
-        <h3>Meta-Project: This Portfolio (Assignment 3.6)</h3>
+        <h3>About This Portfolio (Assignment 3.6)</h3>
         <ul>
-          <li><strong>Built with Gemini:</strong> Structured, designed, and refined through iterative prompting into a single-file HTML/CSS/JS architecture.</li>
-          <li><strong>Zero-Dependency & Fast:</strong> Clean responsive CSS Grid and JavaScript category filtering—easy to scan during a 5-minute oral exam.</li>
-          <li><strong>Continuous Deployment:</strong> Hosted via GitHub Pages so Assignment 3.5 (and any outside projects) can be pushed live anytime before the oral exam.</li>
+          <li><strong>Built with Gemini:</strong> Structured, written, and designed through iterative prompting as a clean single-file website.</li>
+          <li><strong>Easy to Navigate:</strong> Filterable by assignment module so every case can be reviewed quickly during the 5-minute oral exam.</li>
+          <li><strong>Hosted on GitHub Pages:</strong> Live online so Assignment 3.5 can be added as soon as it is finished.</li>
         </ul>
       </div>
     </section>
   </main>
 
   <footer>
-    <p>Hugo Mendes • AI in Business and Accounting Portfolio • Built with Gemini & Hosted on GitHub Pages</p>
+    <p>Hugo Mendes • AI in Business and Accounting Portfolio • Hosted on GitHub Pages</p>
   </footer>
 
   <script>
