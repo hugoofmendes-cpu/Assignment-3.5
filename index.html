@@ -267,19 +267,19 @@
       border-radius: 6px;
     }
 
-    .cat-a1 {
-      background: var(--clay-soft);
-      color: var(--clay);
+    .cat-llm {
+      background: var(--accent-soft);
+      color: var(--accent);
     }
 
-    .cat-a2 {
+    .cat-ml {
       background: var(--sage-soft);
       color: var(--sage);
     }
 
-    .cat-a3 {
-      background: var(--accent-soft);
-      color: var(--accent);
+    .cat-data {
+      background: var(--clay-soft);
+      color: var(--clay);
     }
 
     .cat-upcoming {
@@ -407,21 +407,21 @@
   </header>
 
   <section class="hero">
-    <div class="badge">AI in Business and Accounting — Portfolio</div>
+    <div class="badge">AI & Data Analytics Portfolio</div>
     <h1>Building, Testing & Auditing with <span>Artificial Intelligence</span></h1>
     <p>
-      An individual breakdown of all my applied AI projects across data extraction, machine learning, 
-      forensic auditing, LLM behavioral replications, and knowledge-grounded agents.
+      A curated collection of my applied AI work—spanning empirical LLM behavioral research, 
+      knowledge-grounded agents, computer vision pipelines, and automated forensic data auditing.
     </p>
 
     <div class="stats-bar">
       <div class="stat-box">
-        <div class="stat-num">15</div>
-        <div class="stat-label">Individual Cases</div>
+        <div class="stat-num">13+</div>
+        <div class="stat-label">Completed AI Projects</div>
       </div>
       <div class="stat-box">
-        <div class="stat-num">3</div>
-        <div class="stat-label">Assignment Modules</div>
+        <div class="stat-num">4</div>
+        <div class="stat-label">LLM Replication Studies</div>
       </div>
       <div class="stat-box">
         <div class="stat-num">Python & SQL</div>
@@ -432,352 +432,114 @@
 
   <main id="projects">
     <div class="section-header">
-      <h2>All Projects & Cases</h2>
-      <div class="filters" role="group" aria-label="Filter projects by assignment">
-        <button class="filter-btn active" data-filter="all">All (15)</button>
-        <button class="filter-btn" data-filter="a1">Assignment 1 (6)</button>
-        <button class="filter-btn" data-filter="a2">Assignment 2 (4)</button>
-        <button class="filter-btn" data-filter="a3">Assignment 3 (5)</button>
+      <h2>Featured AI Projects</h2>
+      <div class="filters" role="group" aria-label="Filter projects by category">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="llm">LLM Research & Agents</button>
+        <button class="filter-btn" data-filter="ml">Machine Learning & CV</button>
+        <button class="filter-btn" data-filter="data">Data & Audit Workflows</button>
       </div>
     </div>
 
     <div class="grid" id="project-grid">
 
-      <!-- ==================== ASSIGNMENT 1 ==================== -->
-
-      <!-- 1.1 Invoices -->
-      <article class="card" data-category="a1">
+      <!-- Project 1: Sycophancy -->
+      <article class="card" data-category="llm">
         <div>
           <div class="card-top">
-            <span class="category-tag cat-a1">Document AI</span>
-            <span class="assignment-ref">Assignment 1</span>
-          </div>
-          <h3>Assignment 1 — Invoices</h3>
-          <p>
-            Automated parsing and structured data extraction across 50 PDF invoices 
-            (<code>INV-2026-0001</code> to <code>0050</code>), verified against ground-truth JSON schemas.
-          </p>
-          <div class="detail-block">
-            <strong>Outcome:</strong> Eliminated manual invoice entry while validating line-item and total extraction accuracy.
-          </div>
-        </div>
-        <div class="tags">
-          <span class="tag">PDF Parsing</span>
-          <span class="tag">JSON Validation</span>
-          <span class="tag">Automation</span>
-        </div>
-      </article>
-
-      <!-- 1.2 ML -->
-      <article class="card" data-category="a1">
-        <div>
-          <div class="card-top">
-            <span class="category-tag cat-a1">Machine Learning & CV</span>
-            <span class="assignment-ref">Assignment 1</span>
-          </div>
-          <h3>Assignment 1 — ML</h3>
-          <p>
-            Three-part machine learning suite covering image classification (sheep/animal recognition), 
-            retail shelf monitoring across 3 store zones, and historical time-series forecasting.
-          </p>
-          <div class="detail-block">
-            <strong>Scope:</strong> Combined computer vision object detection with tabular predictive modeling.
-          </div>
-        </div>
-        <div class="tags">
-          <span class="tag">Computer Vision</span>
-          <span class="tag">Shelf Detection</span>
-          <span class="tag">Forecasting</span>
-        </div>
-      </article>
-
-      <!-- 1.3 PCards -->
-      <article class="card" data-category="a1">
-        <div>
-          <div class="card-top">
-            <span class="category-tag cat-a1">Forensic Audit</span>
-            <span class="assignment-ref">Assignment 1</span>
-          </div>
-          <h3>Assignment 1 — PCards</h3>
-          <p>
-            Forensic analysis of a large corporate purchasing card database (<code>pcards.db</code>) 
-            to uncover irregular transactions, split purchases, and internal control red flags.
-          </p>
-          <div class="detail-block">
-            <strong>Method:</strong> Executed targeted SQL audit queries and AI-assisted anomaly profiling.
-          </div>
-        </div>
-        <div class="tags">
-          <span class="tag">SQLite</span>
-          <span class="tag">Fraud Analytics</span>
-          <span class="tag">P-Card Audit</span>
-        </div>
-      </article>
-
-      <!-- 1.4 Pokemon Case -->
-      <article class="card" data-category="a1">
-        <div>
-          <div class="card-top">
-            <span class="category-tag cat-a1">Data Exploration</span>
-            <span class="assignment-ref">Assignment 1</span>
-          </div>
-          <h3>Assignment 1 — Pokemon Case</h3>
-          <p>
-            AI-assisted exploratory data analysis and statistical profiling on structured multi-attribute 
-            datasets to answer targeted analytical business questions.
-          </p>
-          <div class="detail-block">
-            <strong>Focus:</strong> Translating natural-language questions into reproducible data queries and clear reporting.
-          </div>
-        </div>
-        <div class="tags">
-          <span class="tag">EDA</span>
-          <span class="tag">CSV Analytics</span>
-          <span class="tag">AI Data Analysis</span>
-        </div>
-      </article>
-
-      <!-- 1.5 Policies -->
-      <article class="card" data-category="a1">
-        <div>
-          <div class="card-top">
-            <span class="category-tag cat-a1">Compliance</span>
-            <span class="assignment-ref">Assignment 1</span>
-          </div>
-          <h3>Assignment 1 — Policies</h3>
-          <p>
-            Automated corporate policy review and compliance verification against structured policy datasets 
-            (<code>company_policies.csv</code>) to flag rule violations and edge cases.
-          </p>
-          <div class="detail-block">
-            <strong>Outcome:</strong> Streamlined policy cross-checking with documented audit trails.
-          </div>
-        </div>
-        <div class="tags">
-          <span class="tag">Policy Compliance</span>
-          <span class="tag">Rule Evaluation</span>
-          <span class="tag">Structured Data</span>
-        </div>
-      </article>
-
-      <!-- 1.6 Research -->
-      <article class="card" data-category="a1">
-        <div>
-          <div class="card-top">
-            <span class="category-tag cat-a1">Research Synthesis</span>
-            <span class="assignment-ref">Assignment 1</span>
-          </div>
-          <h3>Assignment 1 — Research</h3>
-          <p>
-            Structured AI-supported research synthesis investigating applied AI methodologies, 
-            evidence evaluation, and analytical reporting standards.
-          </p>
-          <div class="detail-block">
-            <strong>Focus:</strong> Critical verification of AI-generated research outputs against primary sources.
-          </div>
-        </div>
-        <div class="tags">
-          <span class="tag">AI Research</span>
-          <span class="tag">Source Verification</span>
-          <span class="tag">Reporting</span>
-        </div>
-      </article>
-
-      <!-- ==================== ASSIGNMENT 2 ==================== -->
-
-      <!-- 2.1 ExamStudio -->
-      <article class="card" data-category="a2">
-        <div>
-          <div class="card-top">
-            <span class="category-tag cat-a2">SQL & Excel</span>
-            <span class="assignment-ref">Assignment 2.1</span>
-          </div>
-          <h3>Assignment 2.1 — ExamStudio</h3>
-          <p>
-            Comprehensive multi-part analytics suite spanning NYC Film Permits, 4 ETL cases, 
-            IntegrateCo payroll reconciliation, restaurant regression, and CS50/PwC SQL databases.
-          </p>
-          <div class="detail-block">
-            <strong>Stack:</strong> Combined advanced Excel ETL/regression modeling with relational SQL querying across Chinook, Movies, and P-Cards.
-          </div>
-        </div>
-        <div class="tags">
-          <span class="tag">SQL</span>
-          <span class="tag">Excel ETL</span>
-          <span class="tag">Regression</span>
-          <span class="tag">Payroll Audit</span>
-        </div>
-      </article>
-
-      <!-- 2.2 Workflows -->
-      <article class="card" data-category="a2">
-        <div>
-          <div class="card-top">
-            <span class="category-tag cat-a2">Workflow Engineering</span>
-            <span class="assignment-ref">Assignment 2.2</span>
-          </div>
-          <h3>Assignment 2.2 — Workflows</h3>
-          <p>
-            Built scalable AI text-processing workflows on e-commerce product reviews (<em>All Beauty</em>) 
-            paired with structured system instructions ("Teach the Assistant").
-          </p>
-          <div class="detail-block">
-            <strong>Focus:</strong> Transforming one-off prompts into repeatable, documented assistant workflows.
-          </div>
-        </div>
-        <div class="tags">
-          <span class="tag">AI Workflows</span>
-          <span class="tag">System Instructions</span>
-          <span class="tag">Review Analysis</span>
-        </div>
-      </article>
-
-      <!-- 2.3 Build-A-Case -->
-      <article class="card" data-category="a2">
-        <div>
-          <div class="card-top">
-            <span class="category-tag cat-a2">Case Engineering</span>
-            <span class="assignment-ref">Assignment 2.3</span>
-          </div>
-          <h3>Assignment 2.3 — Build-A-Case</h3>
-          <p>
-            Designed three synthetic audit cases—process-mining exception detection, invoice-to-receipt 
-            matching, and access-control conflict analysis—complete with Python solvers and validators.
-          </p>
-          <div class="detail-block">
-            <strong>Pipeline:</strong> Built <code>generate_data.py</code>, deterministic <code>solve.py</code> logic, and automated <code>validate.py</code> checks.
-          </div>
-        </div>
-        <div class="tags">
-          <span class="tag">Synthetic Data</span>
-          <span class="tag">Python Solvers</span>
-          <span class="tag">Process Mining</span>
-          <span class="tag">Access Controls</span>
-        </div>
-      </article>
-
-      <!-- 2.4 Build-A-LLM -->
-      <article class="card" data-category="a2">
-        <div>
-          <div class="card-top">
-            <span class="category-tag cat-a2">LLM Foundations</span>
-            <span class="assignment-ref">Assignment 2.4</span>
-          </div>
-          <h3>Assignment 2.4 — Build-A-LLM</h3>
-          <p>
-            Hands-on exploration and implementation of core Large Language Model mechanics, 
-            tokenization, probability distributions, and autoregressive generation.
-          </p>
-          <div class="detail-block">
-            <strong>Takeaway:</strong> Deepened technical understanding of how transformer-based models generate next-token predictions.
-          </div>
-        </div>
-        <div class="tags">
-          <span class="tag">LLM Architecture</span>
-          <span class="tag">Tokenization</span>
-          <span class="tag">Transformers</span>
-        </div>
-      </article>
-
-      <!-- ==================== ASSIGNMENT 3 ==================== -->
-
-      <!-- 3.1 Sycophancy -->
-      <article class="card" data-category="a3">
-        <div>
-          <div class="card-top">
-            <span class="category-tag cat-a3">Behavioral Eval</span>
+            <span class="category-tag cat-llm">LLM Research</span>
             <span class="assignment-ref">Assignment 3.1</span>
           </div>
-          <h3>Assignment 3.1 — Sycophancy</h3>
+          <h3>LLM Sycophancy & Framing Study</h3>
           <p>
-            Empirical Python experiments across four subcases measuring Gemini sycophancy, social framing, 
-            insecure reporting bias, and pro/anti ideological shifts on ISSP survey data.
+            Empirical evaluation across four subcases testing how LLMs shift answers under user pressure, 
+            social framing, insecure reporting prompts, and ideological bias on ISSP survey data.
           </p>
           <div class="detail-block">
-            <strong>Method:</strong> Automated multi-run evaluation pipelines comparing neutral baselines against pressured prompts.
+            <strong>Method:</strong> Built automated Python evaluation harnesses comparing baseline vs. framed responses across pro/anti stances.
           </div>
         </div>
         <div class="tags">
           <span class="tag">Gemini API</span>
           <span class="tag">Python</span>
-          <span class="tag">Sycophancy Eval</span>
-          <span class="tag">ISSP Data</span>
+          <span class="tag">Behavioral Eval</span>
+          <span class="tag">ISSP Dataset</span>
         </div>
       </article>
 
-      <!-- 3.2 Trendslop -->
-      <article class="card" data-category="a3">
+      <!-- Project 2: Lost in the Middle -->
+      <article class="card" data-category="llm">
         <div>
           <div class="card-top">
-            <span class="category-tag cat-a3">Content Benchmarking</span>
-            <span class="assignment-ref">Assignment 3.2</span>
-          </div>
-          <h3>Assignment 3.2 — Trendslop</h3>
-          <p>
-            Evaluated generic LLM business trend writing ("trendslop") against published Harvard Business 
-            Review articles using automated prompt suites and quantitative scoring metrics.
-          </p>
-          <div class="detail-block">
-            <strong>Outcome:</strong> Generated structured CSV benchmarks highlighting analytical depth gaps in generic LLM prose.
-          </div>
-        </div>
-        <div class="tags">
-          <span class="tag">Gemini</span>
-          <span class="tag">HBR Benchmark</span>
-          <span class="tag">Prompt Suites</span>
-        </div>
-      </article>
-
-      <!-- 3.3 Build-A-Replication -->
-      <article class="card" data-category="a3">
-        <div>
-          <div class="card-top">
-            <span class="category-tag cat-a3">Paper Replication</span>
+            <span class="category-tag cat-llm">Paper Replication</span>
             <span class="assignment-ref">Assignment 3.3</span>
           </div>
-          <h3>Assignment 3.3 — Build-A-Replication</h3>
+          <h3>"Lost in the Middle" Context Replication</h3>
           <p>
-            Replicated the <em>"Lost in the Middle"</em> long-context retrieval paper in Python, testing 
-            how document position impacts LLM recall accuracy across long context windows.
+            Replicated the classic long-context retrieval study by systematically varying key-information 
+            placement across multi-document prompts and plotting the U-shaped recall curve.
           </p>
           <div class="detail-block">
-            <strong>Outcome:</strong> Reproduced and plotted the characteristic U-shaped positional accuracy curve across test runs.
+            <strong>Outcome:</strong> Quantified positional accuracy degradation and generated summary visualizations across context positions.
           </div>
         </div>
         <div class="tags">
-          <span class="tag">Lost in the Middle</span>
           <span class="tag">Context Windows</span>
           <span class="tag">Python</span>
-          <span class="tag">Data Visualization</span>
+          <span class="tag">Matplotlib</span>
+          <span class="tag">JSONL Pipelines</span>
         </div>
       </article>
 
-      <!-- 3.4 Simulation -->
-      <article class="card" data-category="a3">
+      <!-- Project 3: Simulation Agent -->
+      <article class="card" data-category="llm">
         <div>
           <div class="card-top">
-            <span class="category-tag cat-a3">AI Agent & RAG</span>
+            <span class="category-tag cat-llm">AI Agent & RAG</span>
             <span class="assignment-ref">Assignment 3.4</span>
           </div>
-          <h3>Assignment 3.4 — Simulation</h3>
+          <h3>AI Syllabus Tutor & Knowledge Agent</h3>
           <p>
-            Built an interactive AI syllabus tutor and simulation agent backed by a 20+ transcript knowledge 
-            base covering RAG, MCP vs. APIs, Prompt Injection, and LLM-as-a-Judge.
+            Built a domain-grounded AI agent powered by a curated 20+ transcript knowledge base covering 
+            Transformers, RAG, MCP vs. APIs, Prompt Injection, and LLM-as-a-Judge.
           </p>
           <div class="detail-block">
-            <strong>Architecture:</strong> Combined custom skill rules (<code>SKILL.md</code>), Python execution (<code>run_agent.py</code>), and a web UI.
+            <strong>Architecture:</strong> Combined custom agent skill definitions (<code>SKILL.md</code>), Python runner scripts, and a web frontend.
           </div>
         </div>
         <div class="tags">
           <span class="tag">AI Agents</span>
-          <span class="tag">Knowledge Base</span>
-          <span class="tag">SKILL.md</span>
+          <span class="tag">RAG</span>
+          <span class="tag">Skill Engineering</span>
           <span class="tag">HTML/JS</span>
         </div>
       </article>
 
-      <!-- 3.5 Self-Defined (Kept exactly as requested) -->
-      <article class="card" data-category="a3">
+      <!-- Project 4: Trendslop -->
+      <article class="card" data-category="llm">
+        <div>
+          <div class="card-top">
+            <span class="category-tag cat-llm">Benchmarking</span>
+            <span class="assignment-ref">Assignment 3.2</span>
+          </div>
+          <h3>"Trendslop" HBR Content Benchmarking</h3>
+          <p>
+            Investigated generic AI-generated business trend writing ("trendslop") against published 
+            Harvard Business Review benchmarks using structured prompt suites and quantitative scoring.
+          </p>
+          <div class="detail-block">
+            <strong>Outcome:</strong> Automated prompt execution and comparative CSV telemetry to isolate stylistic and analytical gaps.
+          </div>
+        </div>
+        <div class="tags">
+          <span class="tag">Gemini</span>
+          <span class="tag">Prompt Engineering</span>
+          <span class="tag">Content Eval</span>
+        </div>
+      </article>
+
+      <!-- Project 5: Self-Defined 3.5 Placeholder -->
+      <article class="card" data-category="llm">
         <div>
           <div class="card-top">
             <span class="category-tag cat-upcoming">In Progress</span>
@@ -795,6 +557,123 @@
         <div class="tags">
           <span class="tag">Custom Workflow</span>
           <span class="tag">Applied AI</span>
+        </div>
+      </article>
+
+      <!-- Project 6: Build-A-Case -->
+      <article class="card" data-category="data">
+        <div>
+          <div class="card-top">
+            <span class="category-tag cat-data">Audit Engineering</span>
+            <span class="assignment-ref">Assignment 2.3</span>
+          </div>
+          <h3>Build-A-Case: Synthetic Audit & Control Cases</h3>
+          <p>
+            Engineered three complete forensic case studies—process-mining exception detection, 
+            invoice-to-receipt matching, and role-based access-control conflict analysis.
+          </p>
+          <div class="detail-block">
+            <strong>Pipeline:</strong> Built synthetic data generators, deterministic Python solvers, and automated validation scripts.
+          </div>
+        </div>
+        <div class="tags">
+          <span class="tag">Synthetic Data</span>
+          <span class="tag">Python</span>
+          <span class="tag">Process Mining</span>
+          <span class="tag">Internal Controls</span>
+        </div>
+      </article>
+
+      <!-- Project 7: Automated Invoice Extraction -->
+      <article class="card" data-category="data">
+        <div>
+          <div class="card-top">
+            <span class="category-tag cat-data">Document AI</span>
+            <span class="assignment-ref">Assignment 1</span>
+          </div>
+          <h3>Automated PDF Invoice Extraction</h3>
+          <p>
+            Extracted structured line-item and header fields from 50 PDF invoices and validated 
+            extraction accuracy directly against ground-truth JSON schemas.
+          </p>
+          <div class="detail-block">
+            <strong>Outcome:</strong> Eliminated manual invoice entry while verifying schema fidelity across all 50 test documents.
+          </div>
+        </div>
+        <div class="tags">
+          <span class="tag">Document Parsing</span>
+          <span class="tag">JSON Validation</span>
+          <span class="tag">Automation</span>
+        </div>
+      </article>
+
+      <!-- Project 8: Computer Vision & Predictive ML -->
+      <article class="card" data-category="ml">
+        <div>
+          <div class="card-top">
+            <span class="category-tag cat-ml">Computer Vision & ML</span>
+            <span class="assignment-ref">Assignment 1</span>
+          </div>
+          <h3>Retail Shelf CV & Predictive Modeling</h3>
+          <p>
+            Three-part machine learning suite covering image classification (animal recognition), 
+            multi-zone retail shelf monitoring, and historical time-series prediction.
+          </p>
+          <div class="detail-block">
+            <strong>Scope:</strong> Evaluated computer vision object detection across 3 store shelf zones plus tabular forecasting.
+          </div>
+        </div>
+        <div class="tags">
+          <span class="tag">Computer Vision</span>
+          <span class="tag">Predictive ML</span>
+          <span class="tag">Image Classification</span>
+        </div>
+      </article>
+
+      <!-- Project 9: AI Workflows & Assistant Teaching -->
+      <article class="card" data-category="llm">
+        <div>
+          <div class="card-top">
+            <span class="category-tag cat-llm">Workflow Design</span>
+            <span class="assignment-ref">Assignment 2.2</span>
+          </div>
+          <h3>Review Mining & "Teach the Assistant"</h3>
+          <p>
+            Designed structured AI workflows to classify and summarize customer sentiment from e-commerce 
+            product reviews, paired with reusable instruction templates for consistent assistant behavior.
+          </p>
+          <div class="detail-block">
+            <strong>Focus:</strong> Turning ad-hoc prompting into repeatable, documented instruction sets.
+          </div>
+        </div>
+        <div class="tags">
+          <span class="tag">Prompt Architecture</span>
+          <span class="tag">Sentiment Analysis</span>
+          <span class="tag">Workflow Automation</span>
+        </div>
+      </article>
+
+      <!-- Project 10: ExamStudio & Forensic SQL/Excel -->
+      <article class="card" data-category="data">
+        <div>
+          <div class="card-top">
+            <span class="category-tag cat-data">Data Analytics</span>
+            <span class="assignment-ref">Assignments 1 & 2.1</span>
+          </div>
+          <h3>Forensic P-Card, SQL & ETL Analytics Suite</h3>
+          <p>
+            Multi-dataset business intelligence and audit investigations across corporate P-Card databases, 
+            company policy compliance, NYC Film Permits, IntegrateCo payroll ETL, and SQL databases.
+          </p>
+          <div class="detail-block">
+            <strong>Tools:</strong> Combined SQL querying, Excel regression/ETL modeling, and AI-assisted anomaly detection.
+          </div>
+        </div>
+        <div class="tags">
+          <span class="tag">SQL</span>
+          <span class="tag">Excel ETL</span>
+          <span class="tag">Regression</span>
+          <span class="tag">Fraud & Policy Audit</span>
         </div>
       </article>
 
@@ -823,7 +702,7 @@
   </main>
 
   <footer>
-    <p>Hugo Mendes • AI in Business and Accounting Portfolio • Hosted on GitHub Pages</p>
+    <p>Hugo Mendes • AI Project Portfolio • Built with AI & Hosted on GitHub Pages</p>
   </footer>
 
   <script>
