@@ -474,17 +474,17 @@
           <h3>Assignment 1 — Invoices</h3>
           <p>
             <strong class="label-asked">What Was Asked</strong>
-            Extract 50 PDF invoices into CSVs using 4 methods (non-LLM script, low-cost LLM, more expensive LLM, and a refined method) and compare errors and API costs against ground truth.
+            Extract 50 PDF invoices into CSVs using 4 methods (a non-LLM script, a low-cost LLM, a more expensive LLM, and a refined method) and compare accuracy and API costs against ground truth.
           </p>
           <p>
             <strong class="label-did">What I Did</strong>
-            Used Gemini to build and evaluate all 4 pipelines: Regex/<code>pypdf</code> (19.44% accuracy), text-based <code>gemini-3.1-flash-lite</code> (75.68%), <code>gemini-3.5-flash-lite</code> (75.59%), and a multimodal PDF + Pydantic pipeline (75.68% across 2,138 rows) that fixed layout errors on the free tier.
+            Used Gemini to build and evaluate all four extraction pipelines—moving from brittle rule-based parsing to text-based LLMs and a refined multimodal PDF approach with strict schema validation that resolved layout errors within free-tier limits.
           </p>
         </div>
         <div class="tags">
           <span class="tag">Gemini</span>
-          <span class="tag">Multimodal + Pydantic</span>
-          <span class="tag">19.4% → 75.7% Accuracy</span>
+          <span class="tag">4 Extraction Methods</span>
+          <span class="tag">Multimodal & Schema</span>
         </div>
       </article>
 
@@ -502,13 +502,13 @@
           </p>
           <p>
             <strong class="label-did">What I Did</strong>
-            Benchmarked sheep counts (LLM ~875 vs. OpenCV 2,544 vs. CountThings 2,996), compared Roboflow vs. Gemini shelf bounding boxes across 7 photos, and trained a Random Forest model (AUC 0.882) showing peak 38 bookings equal only 17.3 expected net rooms.
+            Benchmarked general LLMs against specialized vision tools for livestock counting and shelf-gap detection, and trained classification models in Orange Data Mining to forecast expected net occupancy and overbooking safety.
           </p>
         </div>
         <div class="tags">
-          <span class="tag">Gemini & OpenCV</span>
-          <span class="tag">Roboflow & CountThings</span>
-          <span class="tag">Orange RF (AUC 0.882)</span>
+          <span class="tag">Gemini</span>
+          <span class="tag">Computer Vision</span>
+          <span class="tag">Orange Data Mining</span>
         </div>
       </article>
 
@@ -526,13 +526,13 @@
           </p>
           <p>
             <strong class="label-did">What I Did</strong>
-            Wrote 22 SQLite queries flagging key anomalies (127 users >$50k, 254 same-day splits, 93 $4,900–$4,999.99 charges, Benford digit 1 at 29.53%) and deployed the interactive two-tab Streamlit auditor app on GitHub.
+            Used Gemini to design and run all 22 SQLite control and forensic tests—flagging split purchases, duplicates, and threshold-dodging charges—and deployed an interactive two-tab auditor dashboard.
           </p>
         </div>
         <div class="tags">
           <span class="tag">Gemini & SQLite</span>
           <span class="tag">Benford's Law</span>
-          <span class="tag">Streamlit App</span>
+          <span class="tag">Auditor Dashboard</span>
         </div>
       </article>
 
@@ -550,13 +550,13 @@
           </p>
           <p>
             <strong class="label-did">What I Did</strong>
-            Used <code>gemini-3.5-flash-lite</code> ($0.00 cost, ~2 hours) to parse the Pokémon dataset, code the stat-based evolution advisor in JavaScript, and deploy the live site on GitHub Pages.
+            Used Gemini on the free tier to parse the dataset, build the stat-based evolution advisor, deploy the live web app on GitHub Pages, and document the total build time and zero-cost footprint.
           </p>
         </div>
         <div class="tags">
-          <span class="tag">Gemini 3.5 Flash-Lite</span>
+          <span class="tag">Gemini</span>
           <span class="tag">GitHub Pages</span>
-          <span class="tag">$0.00 Cost / 2 Hrs</span>
+          <span class="tag">Decision Support App</span>
         </div>
       </article>
 
@@ -574,13 +574,13 @@
           </p>
           <p>
             <strong class="label-did">What I Did</strong>
-            Deployed the Streamlit comparison app (RAG hit 0.754s and 143 tokens vs. 3,503 tokens without an index) and built the live <code>@PolicyBot</code> Slack integration citing exact company policies.
+            Deployed a live comparison web app showing how vector-indexed RAG balances speed, low token usage, and strict policy grounding, alongside a working Slack bot that cites exact company policies.
           </p>
         </div>
         <div class="tags">
           <span class="tag">Gemini & RAG</span>
-          <span class="tag">Streamlit App</span>
-          <span class="tag">Slack PolicyBot</span>
+          <span class="tag">Vector Search</span>
+          <span class="tag">Slack Bot</span>
         </div>
       </article>
 
@@ -598,13 +598,13 @@
           </p>
           <p>
             <strong class="label-did">What I Did</strong>
-            Downloaded 133 reports via VIRK, scored design sophistication with <code>gemini-3.5-flash-lite</code>, and ran an OLS regression (N = 127) finding +2.18B DKK in profit per fanciness point (<em>p</em> = 0.0108).
+            Collected annual reports across listed Danish companies, scored their visual design sophistication using Gemini, and ran an OLS regression confirming a statistically significant positive link with net profit.
           </p>
         </div>
         <div class="tags">
-          <span class="tag">Gemini 3.5 Flash-Lite</span>
-          <span class="tag">133 VIRK Reports</span>
-          <span class="tag">OLS Regression (p=0.011)</span>
+          <span class="tag">Gemini</span>
+          <span class="tag">Annual Report Scoring</span>
+          <span class="tag">OLS Regression</span>
         </div>
       </article>
 
@@ -620,17 +620,17 @@
           <h3>Assignment 2.1 — ExamStudio</h3>
           <p>
             <strong class="label-asked">What Was Asked</strong>
-            Build an exam-practice website from scratch for <em>Data Analytics in Accounting</em> (covering the 6 Excel, ETL, payroll, regression, and SQL modules) plus add at least one genuinely useful improvement.
+            Build an exam-practice website from scratch for <em>Data Analytics in Accounting</em> (covering the course's Excel, ETL, payroll, regression, and SQL cases) plus add at least one genuinely useful improvement.
           </p>
           <p>
             <strong class="label-did">What I Did</strong>
-            Used Gemini to build and deploy the GitHub Pages practice portal and implemented <strong>Granular Argument-by-Argument Excel Formula Validation</strong> to eliminate false-positive passes and diagnose exact syntax errors.
+            Built and hosted the practice portal on GitHub Pages grounded strictly in the course materials, adding argument-by-argument Excel formula validation to prevent false-positive passes and diagnose syntax mistakes.
           </p>
         </div>
         <div class="tags">
           <span class="tag">Gemini</span>
           <span class="tag">GitHub Pages</span>
-          <span class="tag">Argument-Level Formula Parser</span>
+          <span class="tag">Formula Validation</span>
         </div>
       </article>
 
@@ -644,17 +644,17 @@
           <h3>Assignment 2.2 — Workflows</h3>
           <p>
             <strong class="label-asked">What Was Asked</strong>
-            Part 1: Build a reusable monthly beauty-review HTML report workflow (<code>AGENTS.md</code> + <code>SKILL.md</code>) for August and September 2023. Part 2: Build a customer-support assistant with a form, flawed knowledge base, email approval flow, and self-updating KB proposals.
+            Part 1: Build a reusable monthly beauty-review HTML report workflow (<code>AGENTS.md</code> + <code>SKILL.md</code>) across two months. Part 2: Build a customer-support assistant with a form, flawed knowledge base, email approval flow, and self-updating KB proposals.
           </p>
           <p>
             <strong class="label-did">What I Did</strong>
-            Created the modular <code>AGENTS.md</code> and 3-skill HTML report pipeline for August/September reviews, and built the cinema advice support system (<code>cinema_knowledge_base.txt</code>) that emails approved replies and updates its KB when corrected.
+            Designed reusable <code>AGENTS.md</code> and <code>SKILL.md</code> instructions for consistent monthly sentiment reporting, and built a human-in-the-loop support workflow that emails approved replies and updates its knowledge base when corrected.
           </p>
         </div>
         <div class="tags">
           <span class="tag">Gemini</span>
-          <span class="tag">AGENTS.md & 3 Skills</span>
-          <span class="tag">Cinema Support KB Loop</span>
+          <span class="tag">AGENTS.md & SKILL.md</span>
+          <span class="tag">Human-in-the-Loop</span>
         </div>
       </article>
 
@@ -672,13 +672,13 @@
           </p>
           <p>
             <strong class="label-did">What I Did</strong>
-            Used Gemini to design and solve a multi-table internal audit case linking <code>Audit_Findings.csv</code>, <code>Business_Units.csv</code>, and <code>Management_Action_Plans.csv</code> with full instructions and worked solutions.
+            Created and solved a structured multi-table internal audit analytics case connecting audit findings, business units, and management action plans with complete starting datasets, rules, and worked solutions.
           </p>
         </div>
         <div class="tags">
           <span class="tag">Gemini</span>
           <span class="tag">Internal Audit Case</span>
-          <span class="tag">Multi-Table Analytics</span>
+          <span class="tag">Case Design</span>
         </div>
       </article>
 
@@ -696,13 +696,13 @@
           </p>
           <p>
             <strong class="label-did">What I Did</strong>
-            Completed all 7 hands-on steps using Gemini for script generation—training the small transformer locally, testing SmolLM2 base vs. chat behavior, running LM Studio locally, and publishing all files to GitHub.
+            Completed all seven hands-on stages—from corpus tokenization and training a small transformer locally on CPU to comparing base vs. chat models and running a local model in LM Studio.
           </p>
         </div>
         <div class="tags">
           <span class="tag">Gemini</span>
-          <span class="tag">FineWeb & Causal Transformer</span>
-          <span class="tag">LM Studio & SmolLM2</span>
+          <span class="tag">Tokenization & Training</span>
+          <span class="tag">Local Models</span>
         </div>
       </article>
 
@@ -722,13 +722,13 @@
           </p>
           <p>
             <strong class="label-did">What I Did</strong>
-            Built and ran 4 Python replication suites on Gemini—testing novel moderators for sycophancy and insecure reporting, running separate pro- vs. anti-immigration analysis rounds on ISSP data, and writing four 2-page reports.
+            Replicated all four studies using Gemini—testing novel moderators for sycophancy and insecure reporting, comparing persona-driven analytical outcomes on ISSP survey data, and summarizing each experiment in a concise report.
           </p>
         </div>
         <div class="tags">
           <span class="tag">Gemini</span>
           <span class="tag">4 Paper Replications</span>
-          <span class="tag">Moderators & ISSP Personas</span>
+          <span class="tag">Bias & Moderators</span>
         </div>
       </article>
 
@@ -746,13 +746,13 @@
           </p>
           <p>
             <strong class="label-did">What I Did</strong>
-            Built <code>run_trendslop_gemini.py</code> to execute the HBR strategic prompt suite plus a custom domain-specific test, logging raw and summary metrics on whether Gemini defaults to generic buzzwords over context-specific judgment.
+            Replicated the HBR prompt experiments alongside a custom domain-specific test on Gemini to evaluate when the model defaults to generic textbook buzzwords instead of tailored strategic advice.
           </p>
         </div>
         <div class="tags">
           <span class="tag">Gemini</span>
           <span class="tag">HBR Trendslop Study</span>
-          <span class="tag">Domain Test</span>
+          <span class="tag">Domain Evaluation</span>
         </div>
       </article>
 
@@ -770,13 +770,13 @@
           </p>
           <p>
             <strong class="label-did">What I Did</strong>
-            Selected <em>"Lost in the Middle"</em> and wrote <code>replicate_lost_in_the_middle.py</code> to test key-fact retrieval across start, middle, and end positions in long Gemini contexts, plotting <code>lost_in_the_middle_curve.png</code>.
+            Selected <em>"Lost in the Middle"</em> and tested Gemini's key-fact recall across start, middle, and end positions in long contexts, reproducing and plotting the classic U-shaped accuracy curve.
           </p>
         </div>
         <div class="tags">
           <span class="tag">Gemini</span>
           <span class="tag">Lost in the Middle</span>
-          <span class="tag">U-Shaped Recall Curve</span>
+          <span class="tag">Context Recall</span>
         </div>
       </article>
 
@@ -794,13 +794,13 @@
           </p>
           <p>
             <strong class="label-did">What I Did</strong>
-            Built both the web simulator (<code>docs/</code>) and the local skill-based agent (<code>AGENTS.md</code>, <code>SKILL.md</code>, <code>run_agent.py</code>) backed by fetched course transcripts, scaling question difficulty and outputting structured feedback.
+            Built both a lightweight web simulator and a local skill-based agent grounded in the course video transcripts that scales question difficulty over a 5-minute session and finishes with targeted review feedback.
           </p>
         </div>
         <div class="tags">
           <span class="tag">Gemini</span>
           <span class="tag">Web + Local Agent</span>
-          <span class="tag">Course Transcripts KB</span>
+          <span class="tag">Course Transcripts</span>
         </div>
       </article>
 
