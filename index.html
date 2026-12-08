@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hugo Mendes — AI Portfolio</title>
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --surface: #131a2a;
+      --surface-hover: #1a2338;
+      --border: #24304a;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-glow: rgba(56, 189, 248, 0.15);
+      --purple: #a78bfa;
+      --emerald: #34d399;
+      --amber: #fbbf24;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(11, 15, 25, 0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 1.15rem;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 12px var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.5rem;
+      font-size: 0.9rem;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    /* Hero Section */
+    .hero {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 4.5rem 1.5rem 3rem;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      background: var(--accent-glow);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 5vw, 3.4rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      margin-bottom: 1.1rem;
+    }
+
+    .hero h1 span {
+      background: linear-gradient(135deg, #38bdf8, #a78bfa);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      max-width: 680px;
+      color: var(--muted);
+      font-size: 1.1rem;
+      margin-bottom: 2rem;
+    }
+
+    .stats-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 1rem;
+      max-width: 760px;
+    }
+
+    .stat-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem 1.25rem;
+    }
+
+    .stat-num {
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .stat-label {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    /* Main Container */
+    main {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem 5rem;
+    }
+
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 2rem;
+      padding-top: 1rem;
+    }
+
+    .section-header h2 {
+      font-size: 1.65rem;
+      letter-spacing: -0.02em;
+    }
+
+    /* Filter Buttons */
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .filter-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 0.45rem 0.95rem;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--accent);
+      color: var(--text);
+    }
+
+    .filter-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #0b0f19;
+      font-weight: 600;
+    }
+
+    /* Project Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+      gap: 1.35rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(56, 189, 248, 0.5);
+      background: var(--surface-hover);
+    }
+
+    .card.hidden {
+      display: none;
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.85rem;
+      gap: 0.5rem;
+    }
+
+    .category-tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 0.25rem 0.6rem;
+      border-radius: 6px;
+    }
+
+    .cat-llm {
+      background: rgba(167, 139, 250, 0.15);
+      color: var(--purple);
+    }
+
+    .cat-ml {
+      background: rgba(52, 211, 153, 0.15);
+      color: var(--emerald);
+    }
+
+    .cat-data {
+      background: rgba(56, 189, 248, 0.15);
+      color: var(--accent);
+    }
+
+    .cat-upcoming {
+      background: rgba(251, 191, 36, 0.15);
+      color: var(--amber);
+    }
+
+    .assignment-ref {
+      font-size: 0.78rem;
+      color: var(--muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+
+    .card h3 {
+      font-size: 1.18rem;
+      margin-bottom: 0.6rem;
+      letter-spacing: -0.01em;
+    }
+
+    .card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 1.15rem;
+    }
+
+    .detail-block {
+      background: rgba(11, 15, 25, 0.55);
+      border-left: 2px solid var(--border);
+      padding: 0.6rem 0.8rem;
+      border-radius: 0 8px 8px 0;
+      font-size: 0.83rem;
+      color: #cbd5e1;
+      margin-bottom: 1.1rem;
+    }
+
+    .detail-block strong {
+      color: var(--text);
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-top: auto;
+    }
+
+    .tag {
+      font-size: 0.76rem;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border);
+      color: #cbd5e1;
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+    }
+
+    /* Takeaways & Meta Section */
+    .reflection-section {
+      margin-top: 4rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.75rem;
+    }
+
+    .panel h3 {
+      font-size: 1.2rem;
+      margin-bottom: 0.85rem;
+      color: var(--text);
+    }
+
+    .panel ul {
+      padding-left: 1.2rem;
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+
+    .panel li {
+      margin-bottom: 0.55rem;
+    }
+
+    .panel li strong {
+      color: var(--text);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2rem 1.5rem;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        Hugo Mendes
+      </div>
+      <nav class="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#takeaways">Key Learnings</a>
+        <a href="#meta">How This Was Built</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="badge">AI & Data Analytics Portfolio</div>
+    <h1>Building, Testing & Auditing with <span>Artificial Intelligence</span></h1>
+    <p>
+      A curated collection of my applied AI work—spanning empirical LLM behavioral research, 
+      knowledge-grounded agents, computer vision pipelines, and automated forensic data auditing.
+    </p>
+
+    <div class="stats-bar">
+      <div class="stat-box">
+        <div class="stat-num">13+</div>
+        <div class="stat-label">Completed AI Projects</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">4</div>
+        <div class="stat-label">LLM Replication Studies</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">Python & SQL</div>
+        <div class="stat-label">Core Analytical Stack</div>
+      </div>
+    </div>
+  </section>
+
+  <main id="projects">
+    <div class="section-header">
+      <h2>Featured AI Projects</h2>
+      <div class="filters" role="group" aria-label="Filter projects by category">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="llm">LLM Research & Agents</button>
+        <button class="filter-btn" data-filter="ml">Machine Learning & CV</button>
+        <button class="filter-btn" data-filter="data">Data & Audit Workflows</button>
+      </div>
+    </div>
+
+    <div class="grid" id="project-grid">
+
+      <!-- Project 1: Sycophancy -->
+      <article class="card" data-category="llm">
+        <div>
+          <div class="card-top">
+            <span class="category-tag cat-llm">LLM Research</span>
+            <span class="assignment-ref">Assignment 3.1</span>
+          </div>
+          <h3>LLM Sycophancy & Framing Study</h3>
+          <p>
+            Empirical evaluation across four subcases testing how LLMs shift answers under user pressure, 
+            social framing, insecure reporting prompts, and ideological bias on ISSP survey data.
+          </p>
+          <div class="detail-block">
+            <strong>Method:</strong> Built automated Python evaluation harnesses comparing baseline vs. framed responses across pro/anti stances.
+          </div>
+        </div>
+        <div class="tags">
+          <span class="tag">Gemini API</span>
+          <span class="tag">Python</span>
+          <span class="tag">Behavioral Eval</span>
+          <span class="tag">ISSP Dataset</span>
+        </div>
+      </article>
+
+      <!-- Project 2: Lost in the Middle -->
+      <article class="card" data-category="llm">
+        <div>
+          <div class="card-top">
+            <span class="category-tag cat-llm">Paper Replication</span>
+            <span class="assignment-ref">Assignment 3.3</span>
+          </div>
+          <h3>"Lost in the Middle" Context Replication</h3>
+          <p>
+            Replicated the classic long-context retrieval study by systematically varying key-information 
+            placement across multi-document prompts and plotting the U-shaped recall curve.
+          </p>
+          <div class="detail-block">
+            <strong>Outcome:</strong> Quantified positional accuracy degradation and generated summary visualizations across context positions.
+          </div>
+        </div>
+        <div class="tags">
+          <span class="tag">Context Windows</span>
+          <span class="tag">Python</span>
+          <span class="tag">Matplotlib</span>
+          <span class="tag">JSONL Pipelines</span>
+        </div>
+      </article>
+
+      <!-- Project 3: Simulation Agent -->
+      <article class="card" data-category="llm">
+        <div>
+          <div class="card-top">
+            <span class="category-tag cat-llm">AI Agent & RAG</span>
+            <span class="assignment-ref">Assignment 3.4</span>
+          </div>
+          <h3>AI Syllabus Tutor & Knowledge Agent</h3>
+          <p>
+            Built a domain-grounded AI agent powered by a curated 20+ transcript knowledge base covering 
+            Transformers, RAG, MCP vs. APIs, Prompt Injection, and LLM-as-a-Judge.
+          </p>
+          <div class="detail-block">
+            <strong>Architecture:</strong> Combined custom agent skill definitions (<code>SKILL.md</code>), Python runner scripts, and a web frontend.
+          </div>
+        </div>
+        <div class="tags">
+          <span class="tag">AI Agents</span>
+          <span class="tag">RAG</span>
+          <span class="tag">Skill Engineering</span>
+          <span class="tag">HTML/JS</span>
+        </div>
+      </article>
+
+      <!-- Project 4: Trendslop -->
+      <article class="card" data-category="llm">
+        <div>
+          <div class="card-top">
+            <span class="category-tag cat-llm">Benchmarking</span>
+            <span class="assignment-ref">Assignment 3.2</span>
+          </div>
+          <h3>"Trendslop" HBR Content Benchmarking</h3>
+          <p>
+            Investigated generic AI-generated business trend writing ("trendslop") against published 
+            Harvard Business Review benchmarks using structured prompt suites and quantitative scoring.
+          </p>
+          <div class="detail-block">
+            <strong>Outcome:</strong> Automated prompt execution and comparative CSV telemetry to isolate stylistic and analytical gaps.
+          </div>
+        </div>
+        <div class="tags">
+          <span class="tag">Gemini</span>
+          <span class="tag">Prompt Engineering</span>
+          <span class="tag">Content Eval</span>
+        </div>
+      </article>
+
+      <!-- Project 5: Self-Defined 3.5 Placeholder -->
+      <article class="card" data-category="llm">
+        <div>
+          <div class="card-top">
+            <span class="category-tag cat-upcoming">In Progress</span>
+            <span class="assignment-ref">Assignment 3.5</span>
+          </div>
+          <h3>Self-Defined AI Project</h3>
+          <p>
+            Independent AI project designed from scratch—currently being finalized and documented 
+            ahead of the oral exam discussion.
+          </p>
+          <div class="detail-block">
+            <strong>Status:</strong> Experimental setup active; full findings and architecture details coming soon.
+          </div>
+        </div>
+        <div class="tags">
+          <span class="tag">Custom Workflow</span>
+          <span class="tag">Applied AI</span>
+        </div>
+      </article>
+
+      <!-- Project 6: Build-A-Case -->
+      <article class="card" data-category="data">
+        <div>
+          <div class="card-top">
+            <span class="category-tag cat-data">Audit Engineering</span>
+            <span class="assignment-ref">Assignment 2.3</span>
+          </div>
+          <h3>Build-A-Case: Synthetic Audit & Control Cases</h3>
+          <p>
+            Engineered three complete forensic case studies—process-mining exception detection, 
+            invoice-to-receipt matching, and role-based access-control conflict analysis.
+          </p>
+          <div class="detail-block">
+            <strong>Pipeline:</strong> Built synthetic data generators, deterministic Python solvers, and automated validation scripts.
+          </div>
+        </div>
+        <div class="tags">
+          <span class="tag">Synthetic Data</span>
+          <span class="tag">Python</span>
+          <span class="tag">Process Mining</span>
+          <span class="tag">Internal Controls</span>
+        </div>
+      </article>
+
+      <!-- Project 7: Automated Invoice Extraction -->
+      <article class="card" data-category="data">
+        <div>
+          <div class="card-top">
+            <span class="category-tag cat-data">Document AI</span>
+            <span class="assignment-ref">Assignment 1</span>
+          </div>
+          <h3>Automated PDF Invoice Extraction</h3>
+          <p>
+            Extracted structured line-item and header fields from 50 PDF invoices and validated 
+            extraction accuracy directly against ground-truth JSON schemas.
+          </p>
+          <div class="detail-block">
+            <strong>Outcome:</strong> Eliminated manual invoice entry while verifying schema fidelity across all 50 test documents.
+          </div>
+        </div>
+        <div class="tags">
+          <span class="tag">Document Parsing</span>
+          <span class="tag">JSON Validation</span>
+          <span class="tag">Automation</span>
+        </div>
+      </article>
+
+      <!-- Project 8: Computer Vision & Predictive ML -->
+      <article class="card" data-category="ml">
+        <div>
+          <div class="card-top">
+            <span class="category-tag cat-ml">Computer Vision & ML</span>
+            <span class="assignment-ref">Assignment 1</span>
+          </div>
+          <h3>Retail Shelf CV & Predictive Modeling</h3>
+          <p>
+            Three-part machine learning suite covering image classification (animal recognition), 
+            multi-zone retail shelf monitoring, and historical time-series prediction.
+          </p>
+          <div class="detail-block">
+            <strong>Scope:</strong> Evaluated computer vision object detection across 3 store shelf zones plus tabular forecasting.
+          </div>
+        </div>
+        <div class="tags">
+          <span class="tag">Computer Vision</span>
+          <span class="tag">Predictive ML</span>
+          <span class="tag">Image Classification</span>
+        </div>
+      </article>
+
+      <!-- Project 9: AI Workflows & Assistant Teaching -->
+      <article class="card" data-category="llm">
+        <div>
+          <div class="card-top">
+            <span class="category-tag cat-llm">Workflow Design</span>
+            <span class="assignment-ref">Assignment 2.2</span>
+          </div>
+          <h3>Review Mining & "Teach the Assistant"</h3>
+          <p>
+            Designed structured AI workflows to classify and summarize customer sentiment from e-commerce 
+            product reviews, paired with reusable instruction templates for consistent assistant behavior.
+          </p>
+          <div class="detail-block">
+            <strong>Focus:</strong> Turning ad-hoc prompting into repeatable, documented instruction sets.
+          </div>
+        </div>
+        <div class="tags">
+          <span class="tag">Prompt Architecture</span>
+          <span class="tag">Sentiment Analysis</span>
+          <span class="tag">Workflow Automation</span>
+        </div>
+      </article>
+
+      <!-- Project 10: ExamStudio & Forensic SQL/Excel -->
+      <article class="card" data-category="data">
+        <div>
+          <div class="card-top">
+            <span class="category-tag cat-data">Data Analytics</span>
+            <span class="assignment-ref">Assignments 1 & 2.1</span>
+          </div>
+          <h3>Forensic P-Card, SQL & ETL Analytics Suite</h3>
+          <p>
+            Multi-dataset business intelligence and audit investigations across corporate P-Card databases, 
+            company policy compliance, NYC Film Permits, IntegrateCo payroll ETL, and SQL databases.
+          </p>
+          <div class="detail-block">
+            <strong>Tools:</strong> Combined SQL querying, Excel regression/ETL modeling, and AI-assisted anomaly detection.
+          </div>
+        </div>
+        <div class="tags">
+          <span class="tag">SQL</span>
+          <span class="tag">Excel ETL</span>
+          <span class="tag">Regression</span>
+          <span class="tag">Fraud & Policy Audit</span>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- Reflections & Meta Section -->
+    <section class="reflection-section">
+      <div class="panel" id="takeaways">
+        <h3>Key Takeaways for AI Engineering</h3>
+        <ul>
+          <li><strong>Probabilistic vs. Deterministic:</strong> LLMs excel at unstructured extraction and synthesis, while Python/SQL validators ensure deterministic accuracy in audit workflows.</li>
+          <li><strong>Context & Framing Matter:</strong> Replicating <em>Lost in the Middle</em> and sycophancy benchmarks proved how prompt structure and context placement directly alter model reliability.</li>
+          <li><strong>Systems Over Single Prompts:</strong> Combining structured skills, grounding transcripts, and validation checks outperforms one-shot prompting.</li>
+        </ul>
+      </div>
+
+      <div class="panel" id="meta">
+        <h3>Meta-Project: This Portfolio</h3>
+        <ul>
+          <li><strong>Built with AI:</strong> Structured, designed, and coded through iterative human-AI collaboration using a single-file HTML/CSS/JS architecture.</li>
+          <li><strong>Zero-Dependency & Fast:</strong> Vanilla responsive CSS Grid and JavaScript category filtering—no heavy frameworks required.</li>
+          <li><strong>Continuous Deployment:</strong> Hosted via GitHub Pages so new experiments (including Assignment 3.5) can be pushed live anytime before the oral exam.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Hugo Mendes • AI Project Portfolio • Built with AI & Hosted on GitHub Pages</p>
+  </footer>
+
+  <script>
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.card');
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        const filter = btn.getAttribute('data-filter');
+
+        cards.forEach(card => {
+          if (filter === 'all' || card.getAttribute('data-category') === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
