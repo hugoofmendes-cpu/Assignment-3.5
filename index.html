@@ -235,7 +235,6 @@
       padding: 1.6rem;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
       box-shadow: 0 1px 3px rgba(28, 25, 23, 0.04);
       transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
     }
@@ -306,6 +305,10 @@
       margin-bottom: 0.95rem;
     }
 
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
     .card p strong.label-asked {
       color: var(--accent);
       font-size: 0.74rem;
@@ -339,28 +342,10 @@
       border-radius: 0 8px 8px 0;
       font-size: 0.84rem;
       color: #44403c;
-      margin-bottom: 1.2rem;
     }
 
     .detail-block strong {
       color: var(--text);
-    }
-
-    .tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.4rem;
-      margin-top: auto;
-    }
-
-    .tag {
-      font-size: 0.76rem;
-      background: var(--bg);
-      border: 1px solid var(--border);
-      color: var(--muted);
-      font-weight: 500;
-      padding: 0.2rem 0.55rem;
-      border-radius: 6px;
     }
 
     /* Takeaways & Meta Section */
@@ -466,363 +451,259 @@
 
       <!-- 1.1 Invoices -->
       <article class="card" data-category="a1">
-        <div>
-          <div class="card-top">
-            <span class="category-tag cat-a1">Document Extraction</span>
-            <span class="assignment-ref">Assignment 1</span>
-          </div>
-          <h3>Assignment 1 — Invoices</h3>
-          <p>
-            <strong class="label-asked">What Was Asked</strong>
-            Extract 50 PDF invoices into CSVs using 4 methods (a non-LLM script, a low-cost LLM, a more expensive LLM, and a refined method) and compare accuracy and API costs against ground truth.
-          </p>
-          <p>
-            <strong class="label-did">What I Did</strong>
-            Used Gemini to build and evaluate all four extraction pipelines—moving from brittle rule-based parsing to text-based LLMs and a refined multimodal PDF approach with strict schema validation that resolved layout errors within free-tier limits.
-          </p>
+        <div class="card-top">
+          <span class="category-tag cat-a1">Document Extraction</span>
+          <span class="assignment-ref">Assignment 1</span>
         </div>
-        <div class="tags">
-          <span class="tag">Gemini</span>
-          <span class="tag">4 Extraction Methods</span>
-          <span class="tag">Multimodal & Schema</span>
-        </div>
+        <h3>Assignment 1 — Invoices</h3>
+        <p>
+          <strong class="label-asked">What Was Asked</strong>
+          Extract 50 PDF invoices into CSVs using 4 methods (a non-LLM script, a low-cost LLM, a more expensive LLM, and a refined method) and compare accuracy and API costs against ground truth.
+        </p>
+        <p>
+          <strong class="label-did">What I Did</strong>
+          Used Gemini to build and evaluate all four extraction pipelines—moving from brittle rule-based parsing to text-based LLMs and a refined multimodal PDF approach with strict schema validation that resolved layout errors within free-tier limits.
+        </p>
       </article>
 
       <!-- 1.2 ML -->
       <article class="card" data-category="a1">
-        <div>
-          <div class="card-top">
-            <span class="category-tag cat-a1">Machine Learning</span>
-            <span class="assignment-ref">Assignment 1</span>
-          </div>
-          <h3>Assignment 1 — ML</h3>
-          <p>
-            <strong class="label-asked">What Was Asked</strong>
-            Part 1: Count sheep for an audit (LLM vs. script vs. CountThings). Part 2: Detect empty retail shelves with a local overlay webpage (LLM vs. Roboflow). Part 3: Model 37-room hotel overbooking in Orange Data Mining.
-          </p>
-          <p>
-            <strong class="label-did">What I Did</strong>
-            Benchmarked general LLMs against specialized vision tools for livestock counting and shelf-gap detection, and trained classification models in Orange Data Mining to forecast expected net occupancy and overbooking safety.
-          </p>
+        <div class="card-top">
+          <span class="category-tag cat-a1">Machine Learning</span>
+          <span class="assignment-ref">Assignment 1</span>
         </div>
-        <div class="tags">
-          <span class="tag">Gemini</span>
-          <span class="tag">Computer Vision</span>
-          <span class="tag">Orange Data Mining</span>
-        </div>
+        <h3>Assignment 1 — ML</h3>
+        <p>
+          <strong class="label-asked">What Was Asked</strong>
+          Part 1: Count sheep for an audit (LLM vs. script vs. CountThings). Part 2: Detect empty retail shelves with a local overlay webpage (LLM vs. Roboflow). Part 3: Model 37-room hotel overbooking in Orange Data Mining.
+        </p>
+        <p>
+          <strong class="label-did">What I Did</strong>
+          Benchmarked general LLMs against specialized vision tools for livestock counting and shelf-gap detection, and trained classification models in Orange Data Mining to forecast expected net occupancy and overbooking safety.
+        </p>
       </article>
 
       <!-- 1.3 PCards -->
       <article class="card" data-category="a1">
-        <div>
-          <div class="card-top">
-            <span class="category-tag cat-a1">Forensic Audit</span>
-            <span class="assignment-ref">Assignment 1</span>
-          </div>
-          <h3>Assignment 1 — PCards</h3>
-          <p>
-            <strong class="label-asked">What Was Asked</strong>
-            Audit OSU's 2014 P-card dataset across 14 internal control tests, 8 forensic fraud tests (Benford's Law, duplicates, round numbers), and deploy a two-tab auditor search & NL query website.
-          </p>
-          <p>
-            <strong class="label-did">What I Did</strong>
-            Used Gemini to design and run all 22 SQLite control and forensic tests—flagging split purchases, duplicates, and threshold-dodging charges—and deployed an interactive two-tab auditor dashboard.
-          </p>
+        <div class="card-top">
+          <span class="category-tag cat-a1">Forensic Audit</span>
+          <span class="assignment-ref">Assignment 1</span>
         </div>
-        <div class="tags">
-          <span class="tag">Gemini & SQLite</span>
-          <span class="tag">Benford's Law</span>
-          <span class="tag">Auditor Dashboard</span>
-        </div>
+        <h3>Assignment 1 — PCards</h3>
+        <p>
+          <strong class="label-asked">What Was Asked</strong>
+          Audit OSU's 2014 P-card dataset across 14 internal control tests, 8 forensic fraud tests (Benford's Law, duplicates, round numbers), and deploy a two-tab auditor search & NL query website.
+        </p>
+        <p>
+          <strong class="label-did">What I Did</strong>
+          Used Gemini to design and run all 22 SQLite control and forensic tests—flagging split purchases, duplicates, and threshold-dodging charges—and deployed an interactive two-tab auditor dashboard.
+        </p>
       </article>
 
       <!-- 1.4 Pokemon Case -->
       <article class="card" data-category="a1">
-        <div>
-          <div class="card-top">
-            <span class="category-tag cat-a1">Web App</span>
-            <span class="assignment-ref">Assignment 1</span>
-          </div>
-          <h3>Assignment 1 — Pokemon Case</h3>
-          <p>
-            <strong class="label-asked">What Was Asked</strong>
-            Build and host a website on GitHub Pages displaying Pokémon with images that helps users decide <em>"Should I evolve this Pokemon?"</em>—plus log development time and AI cost.
-          </p>
-          <p>
-            <strong class="label-did">What I Did</strong>
-            Used Gemini on the free tier to parse the dataset, build the stat-based evolution advisor, deploy the live web app on GitHub Pages, and document the total build time and zero-cost footprint.
-          </p>
+        <div class="card-top">
+          <span class="category-tag cat-a1">Web App</span>
+          <span class="assignment-ref">Assignment 1</span>
         </div>
-        <div class="tags">
-          <span class="tag">Gemini</span>
-          <span class="tag">GitHub Pages</span>
-          <span class="tag">Decision Support App</span>
-        </div>
+        <h3>Assignment 1 — Pokemon Case</h3>
+        <p>
+          <strong class="label-asked">What Was Asked</strong>
+          Build and host a website on GitHub Pages displaying Pokémon with images that helps users decide <em>"Should I evolve this Pokemon?"</em>—plus log development time and AI cost.
+        </p>
+        <p>
+          <strong class="label-did">What I Did</strong>
+          Used Gemini on the free tier to parse the dataset, build the stat-based evolution advisor, deploy the live web app on GitHub Pages, and document the total build time and zero-cost footprint.
+        </p>
       </article>
 
       <!-- 1.5 Policies -->
       <article class="card" data-category="a1">
-        <div>
-          <div class="card-top">
-            <span class="category-tag cat-a1">Compliance Bot</span>
-            <span class="assignment-ref">Assignment 1</span>
-          </div>
-          <h3>Assignment 1 — Policies</h3>
-          <p>
-            <strong class="label-asked">What Was Asked</strong>
-            Build a deployed website and Slack bot comparing rules-based search, an LLM without a vector index, and an LLM with a vector index on speed, tokens, and grounding.
-          </p>
-          <p>
-            <strong class="label-did">What I Did</strong>
-            Deployed a live comparison web app showing how vector-indexed RAG balances speed, low token usage, and strict policy grounding, alongside a working Slack bot that cites exact company policies.
-          </p>
+        <div class="card-top">
+          <span class="category-tag cat-a1">Compliance Bot</span>
+          <span class="assignment-ref">Assignment 1</span>
         </div>
-        <div class="tags">
-          <span class="tag">Gemini & RAG</span>
-          <span class="tag">Vector Search</span>
-          <span class="tag">Slack Bot</span>
-        </div>
+        <h3>Assignment 1 — Policies</h3>
+        <p>
+          <strong class="label-asked">What Was Asked</strong>
+          Build a deployed website and Slack bot comparing rules-based search, an LLM without a vector index, and an LLM with a vector index on speed, tokens, and grounding.
+        </p>
+        <p>
+          <strong class="label-did">What I Did</strong>
+          Deployed a live comparison web app showing how vector-indexed RAG balances speed, low token usage, and strict policy grounding, alongside a working Slack bot that cites exact company policies.
+        </p>
       </article>
 
       <!-- 1.6 Research -->
       <article class="card" data-category="a1">
-        <div>
-          <div class="card-top">
-            <span class="category-tag cat-a1">Empirical Research</span>
-            <span class="assignment-ref">Assignment 1</span>
-          </div>
-          <h3>Assignment 1 — Research</h3>
-          <p>
-            <strong class="label-asked">What Was Asked</strong>
-            Download annual reports for Copenhagen Stock Exchange firms, rate their visual "fanciness" (1–5) with an LLM script, and run an OLS regression testing how fanciness relates to net profit.
-          </p>
-          <p>
-            <strong class="label-did">What I Did</strong>
-            Collected annual reports across listed Danish companies, scored their visual design sophistication using Gemini, and ran an OLS regression confirming a statistically significant positive link with net profit.
-          </p>
+        <div class="card-top">
+          <span class="category-tag cat-a1">Empirical Research</span>
+          <span class="assignment-ref">Assignment 1</span>
         </div>
-        <div class="tags">
-          <span class="tag">Gemini</span>
-          <span class="tag">Annual Report Scoring</span>
-          <span class="tag">OLS Regression</span>
-        </div>
+        <h3>Assignment 1 — Research</h3>
+        <p>
+          <strong class="label-asked">What Was Asked</strong>
+          Download annual reports for Copenhagen Stock Exchange firms, rate their visual "fanciness" (1–5) with an LLM script, and run an OLS regression testing how fanciness relates to net profit.
+        </p>
+        <p>
+          <strong class="label-did">What I Did</strong>
+          Collected annual reports across listed Danish companies, scored their visual design sophistication using Gemini, and ran an OLS regression confirming a statistically significant positive link with net profit.
+        </p>
       </article>
 
       <!-- ==================== ASSIGNMENT 2 ==================== -->
 
       <!-- 2.1 ExamStudio -->
       <article class="card" data-category="a2">
-        <div>
-          <div class="card-top">
-            <span class="category-tag cat-a2">Exam Practice App</span>
-            <span class="assignment-ref">Assignment 2.1</span>
-          </div>
-          <h3>Assignment 2.1 — ExamStudio</h3>
-          <p>
-            <strong class="label-asked">What Was Asked</strong>
-            Build an exam-practice website from scratch for <em>Data Analytics in Accounting</em> (covering the course's Excel, ETL, payroll, regression, and SQL cases) plus add at least one genuinely useful improvement.
-          </p>
-          <p>
-            <strong class="label-did">What I Did</strong>
-            Built and hosted the practice portal on GitHub Pages grounded strictly in the course materials, adding argument-by-argument Excel formula validation to prevent false-positive passes and diagnose syntax mistakes.
-          </p>
+        <div class="card-top">
+          <span class="category-tag cat-a2">Exam Practice App</span>
+          <span class="assignment-ref">Assignment 2.1</span>
         </div>
-        <div class="tags">
-          <span class="tag">Gemini</span>
-          <span class="tag">GitHub Pages</span>
-          <span class="tag">Formula Validation</span>
-        </div>
+        <h3>Assignment 2.1 — ExamStudio</h3>
+        <p>
+          <strong class="label-asked">What Was Asked</strong>
+          Build an exam-practice website from scratch for <em>Data Analytics in Accounting</em> (covering the course's Excel, ETL, payroll, regression, and SQL cases) plus add at least one genuinely useful improvement.
+        </p>
+        <p>
+          <strong class="label-did">What I Did</strong>
+          Built and hosted the practice portal on GitHub Pages grounded strictly in the course materials, adding argument-by-argument Excel formula validation to prevent false-positive passes and diagnose syntax mistakes.
+        </p>
       </article>
 
       <!-- 2.2 Workflows -->
       <article class="card" data-category="a2">
-        <div>
-          <div class="card-top">
-            <span class="category-tag cat-a2">Agentic Workflows</span>
-            <span class="assignment-ref">Assignment 2.2</span>
-          </div>
-          <h3>Assignment 2.2 — Workflows</h3>
-          <p>
-            <strong class="label-asked">What Was Asked</strong>
-            Part 1: Build a reusable monthly beauty-review HTML report workflow (<code>AGENTS.md</code> + <code>SKILL.md</code>) across two months. Part 2: Build a customer-support assistant with a form, flawed knowledge base, email approval flow, and self-updating KB proposals.
-          </p>
-          <p>
-            <strong class="label-did">What I Did</strong>
-            Designed reusable <code>AGENTS.md</code> and <code>SKILL.md</code> instructions for consistent monthly sentiment reporting, and built a human-in-the-loop support workflow that emails approved replies and updates its knowledge base when corrected.
-          </p>
+        <div class="card-top">
+          <span class="category-tag cat-a2">Agentic Workflows</span>
+          <span class="assignment-ref">Assignment 2.2</span>
         </div>
-        <div class="tags">
-          <span class="tag">Gemini</span>
-          <span class="tag">AGENTS.md & SKILL.md</span>
-          <span class="tag">Human-in-the-Loop</span>
-        </div>
+        <h3>Assignment 2.2 — Workflows</h3>
+        <p>
+          <strong class="label-asked">What Was Asked</strong>
+          Part 1: Build a reusable monthly beauty-review HTML report workflow (<code>AGENTS.md</code> + <code>SKILL.md</code>) across two months. Part 2: Build a customer-support assistant with a form, flawed knowledge base, email approval flow, and self-updating KB proposals.
+        </p>
+        <p>
+          <strong class="label-did">What I Did</strong>
+          Designed reusable <code>AGENTS.md</code> and <code>SKILL.md</code> instructions for consistent monthly sentiment reporting, and built a human-in-the-loop support workflow that emails approved replies and updates its knowledge base when corrected.
+        </p>
       </article>
 
       <!-- 2.3 Build-A-Case -->
       <article class="card" data-category="a2">
-        <div>
-          <div class="card-top">
-            <span class="category-tag cat-a2">Case Design</span>
-            <span class="assignment-ref">Assignment 2.3</span>
-          </div>
-          <h3>Assignment 2.3 — Build-A-Case</h3>
-          <p>
-            <strong class="label-asked">What Was Asked</strong>
-            Design and solve a realistic, career-relevant business/accounting computing case (~14 hours of work) that requires genuine learning rather than one-shot prompting.
-          </p>
-          <p>
-            <strong class="label-did">What I Did</strong>
-            Created and solved a structured multi-table internal audit analytics case connecting audit findings, business units, and management action plans with complete starting datasets, rules, and worked solutions.
-          </p>
+        <div class="card-top">
+          <span class="category-tag cat-a2">Case Design</span>
+          <span class="assignment-ref">Assignment 2.3</span>
         </div>
-        <div class="tags">
-          <span class="tag">Gemini</span>
-          <span class="tag">Internal Audit Case</span>
-          <span class="tag">Case Design</span>
-        </div>
+        <h3>Assignment 2.3 — Build-A-Case</h3>
+        <p>
+          <strong class="label-asked">What Was Asked</strong>
+          Design and solve a realistic, career-relevant business/accounting computing case (~14 hours of work) that requires genuine learning rather than one-shot prompting.
+        </p>
+        <p>
+          <strong class="label-did">What I Did</strong>
+          Created and solved a structured multi-table internal audit analytics case connecting audit findings, business units, and management action plans with complete starting datasets, rules, and worked solutions.
+        </p>
       </article>
 
       <!-- 2.4 Build-A-LLM -->
       <article class="card" data-category="a2">
-        <div>
-          <div class="card-top">
-            <span class="category-tag cat-a2">LLM Foundations</span>
-            <span class="assignment-ref">Assignment 2.4</span>
-          </div>
-          <h3>Assignment 2.4 — Build-A-LLM</h3>
-          <p>
-            <strong class="label-asked">What Was Asked</strong>
-            Follow the 7-step LLM pipeline: prepare FineWeb text, inspect bytes and GPT-4o tokens, train a tiny causal transformer on CPU, compare base vs. instruct models, test math/hallucinations, and run a local model in LM Studio.
-          </p>
-          <p>
-            <strong class="label-did">What I Did</strong>
-            Completed all seven hands-on stages—from corpus tokenization and training a small transformer locally on CPU to comparing base vs. chat models and running a local model in LM Studio.
-          </p>
+        <div class="card-top">
+          <span class="category-tag cat-a2">LLM Foundations</span>
+          <span class="assignment-ref">Assignment 2.4</span>
         </div>
-        <div class="tags">
-          <span class="tag">Gemini</span>
-          <span class="tag">Tokenization & Training</span>
-          <span class="tag">Local Models</span>
-        </div>
+        <h3>Assignment 2.4 — Build-A-LLM</h3>
+        <p>
+          <strong class="label-asked">What Was Asked</strong>
+          Follow the 7-step LLM pipeline: prepare FineWeb text, inspect bytes and GPT-4o tokens, train a tiny causal transformer on CPU, compare base vs. instruct models, test math/hallucinations, and run a local model in LM Studio.
+        </p>
+        <p>
+          <strong class="label-did">What I Did</strong>
+          Completed all seven hands-on stages—from corpus tokenization and training a small transformer locally on CPU to comparing base vs. chat models and running a local model in LM Studio.
+        </p>
       </article>
 
       <!-- ==================== ASSIGNMENT 3 ==================== -->
 
       <!-- 3.1 Sycophancy -->
       <article class="card" data-category="a3">
-        <div>
-          <div class="card-top">
-            <span class="category-tag cat-a3">Paper Replications</span>
-            <span class="assignment-ref">Assignment 3.1</span>
-          </div>
-          <h3>Assignment 3.1 — Sycophancy</h3>
-          <p>
-            <strong class="label-asked">What Was Asked</strong>
-            Replicate 4 papers across 4 subcases: user sycophancy + moderator (Sharma et al.), action endorsement (Cheng et al.), insecure reporting + moderator (Huang et al.), and pro/anti-immigration persona bias on ISSP welfare data (Miao et al.).
-          </p>
-          <p>
-            <strong class="label-did">What I Did</strong>
-            Replicated all four studies using Gemini—testing novel moderators for sycophancy and insecure reporting, comparing persona-driven analytical outcomes on ISSP survey data, and summarizing each experiment in a concise report.
-          </p>
+        <div class="card-top">
+          <span class="category-tag cat-a3">Paper Replications</span>
+          <span class="assignment-ref">Assignment 3.1</span>
         </div>
-        <div class="tags">
-          <span class="tag">Gemini</span>
-          <span class="tag">4 Paper Replications</span>
-          <span class="tag">Bias & Moderators</span>
-        </div>
+        <h3>Assignment 3.1 — Sycophancy</h3>
+        <p>
+          <strong class="label-asked">What Was Asked</strong>
+          Replicate 4 papers across 4 subcases: user sycophancy + moderator (Sharma et al.), action endorsement (Cheng et al.), insecure reporting + moderator (Huang et al.), and pro/anti-immigration persona bias on ISSP welfare data (Miao et al.).
+        </p>
+        <p>
+          <strong class="label-did">What I Did</strong>
+          Replicated all four studies using Gemini—testing novel moderators for sycophancy and insecure reporting, comparing persona-driven analytical outcomes on ISSP survey data, and summarizing each experiment in a concise report.
+        </p>
       </article>
 
       <!-- 3.2 Trendslop -->
       <article class="card" data-category="a3">
-        <div>
-          <div class="card-top">
-            <span class="category-tag cat-a3">Strategic Advice Eval</span>
-            <span class="assignment-ref">Assignment 3.2</span>
-          </div>
-          <h3>Assignment 3.2 — Trendslop</h3>
-          <p>
-            <strong class="label-asked">What Was Asked</strong>
-            Replicate Romasanta, Thomas, and Levina's HBR study on generic "trendslop" strategic advice and design an additional test in a chosen business discipline.
-          </p>
-          <p>
-            <strong class="label-did">What I Did</strong>
-            Replicated the HBR prompt experiments alongside a custom domain-specific test on Gemini to evaluate when the model defaults to generic textbook buzzwords instead of tailored strategic advice.
-          </p>
+        <div class="card-top">
+          <span class="category-tag cat-a3">Strategic Advice Eval</span>
+          <span class="assignment-ref">Assignment 3.2</span>
         </div>
-        <div class="tags">
-          <span class="tag">Gemini</span>
-          <span class="tag">HBR Trendslop Study</span>
-          <span class="tag">Domain Evaluation</span>
-        </div>
+        <h3>Assignment 3.2 — Trendslop</h3>
+        <p>
+          <strong class="label-asked">What Was Asked</strong>
+          Replicate Romasanta, Thomas, and Levina's HBR study on generic "trendslop" strategic advice and design an additional test in a chosen business discipline.
+        </p>
+        <p>
+          <strong class="label-did">What I Did</strong>
+          Replicated the HBR prompt experiments alongside a custom domain-specific test on Gemini to evaluate when the model defaults to generic textbook buzzwords instead of tailored strategic advice.
+        </p>
       </article>
 
       <!-- 3.3 Build-A-Replication -->
       <article class="card" data-category="a3">
-        <div>
-          <div class="card-top">
-            <span class="category-tag cat-a3">Custom Replication</span>
-            <span class="assignment-ref">Assignment 3.3</span>
-          </div>
-          <h3>Assignment 3.3 — Build-A-Replication</h3>
-          <p>
-            <strong class="label-asked">What Was Asked</strong>
-            Choose an impactful AI research paper, explain why its findings matter, and replicate one main finding to test whether it holds in your own setting.
-          </p>
-          <p>
-            <strong class="label-did">What I Did</strong>
-            Selected <em>"Lost in the Middle"</em> and tested Gemini's key-fact recall across start, middle, and end positions in long contexts, reproducing and plotting the classic U-shaped accuracy curve.
-          </p>
+        <div class="card-top">
+          <span class="category-tag cat-a3">Custom Replication</span>
+          <span class="assignment-ref">Assignment 3.3</span>
         </div>
-        <div class="tags">
-          <span class="tag">Gemini</span>
-          <span class="tag">Lost in the Middle</span>
-          <span class="tag">Context Recall</span>
-        </div>
+        <h3>Assignment 3.3 — Build-A-Replication</h3>
+        <p>
+          <strong class="label-asked">What Was Asked</strong>
+          Choose an impactful AI research paper, explain why its findings matter, and replicate one main finding to test whether it holds in your own setting.
+        </p>
+        <p>
+          <strong class="label-did">What I Did</strong>
+          Selected <em>"Lost in the Middle"</em> and tested Gemini's key-fact recall across start, middle, and end positions in long contexts, reproducing and plotting the classic U-shaped accuracy curve.
+        </p>
       </article>
 
       <!-- 3.4 Simulation -->
       <article class="card" data-category="a3">
-        <div>
-          <div class="card-top">
-            <span class="category-tag cat-a3">Interview Simulator</span>
-            <span class="assignment-ref">Assignment 3.4</span>
-          </div>
-          <h3>Assignment 3.4 — Simulation</h3>
-          <p>
-            <strong class="label-asked">What Was Asked</strong>
-            Build two AI Job Interview Simulators—a simple API-connected website and a local <code>AGENTS.md</code>/<code>SKILL.md</code> project grounded in Karpathy's LLM video, Anthropic Academy, and the IBM videos—to run a 5-minute mock interview with feedback.
-          </p>
-          <p>
-            <strong class="label-did">What I Did</strong>
-            Built both a lightweight web simulator and a local skill-based agent grounded in the course video transcripts that scales question difficulty over a 5-minute session and finishes with targeted review feedback.
-          </p>
+        <div class="card-top">
+          <span class="category-tag cat-a3">Interview Simulator</span>
+          <span class="assignment-ref">Assignment 3.4</span>
         </div>
-        <div class="tags">
-          <span class="tag">Gemini</span>
-          <span class="tag">Web + Local Agent</span>
-          <span class="tag">Course Transcripts</span>
-        </div>
+        <h3>Assignment 3.4 — Simulation</h3>
+        <p>
+          <strong class="label-asked">What Was Asked</strong>
+          Build two AI Job Interview Simulators—a simple API-connected website and a local <code>AGENTS.md</code>/<code>SKILL.md</code> project grounded in Karpathy's LLM video, Anthropic Academy, and the IBM videos—to run a 5-minute mock interview with feedback.
+        </p>
+        <p>
+          <strong class="label-did">What I Did</strong>
+          Built both a lightweight web simulator and a local skill-based agent grounded in the course video transcripts that scales question difficulty over a 5-minute session and finishes with targeted review feedback.
+        </p>
       </article>
 
       <!-- 3.5 Self-Defined (Kept exactly as requested) -->
       <article class="card" data-category="a3">
-        <div>
-          <div class="card-top">
-            <span class="category-tag cat-upcoming">In Progress</span>
-            <span class="assignment-ref">Assignment 3.5</span>
-          </div>
-          <h3>Self-Defined AI Project</h3>
-          <p>
-            Independent AI project designed from scratch—currently being finalized and documented 
-            ahead of the oral exam discussion.
-          </p>
-          <div class="detail-block">
-            <strong>Status:</strong> Experimental setup active; full findings and architecture details coming soon.
-          </div>
+        <div class="card-top">
+          <span class="category-tag cat-upcoming">In Progress</span>
+          <span class="assignment-ref">Assignment 3.5</span>
         </div>
-        <div class="tags">
-          <span class="tag">Custom Workflow</span>
-          <span class="tag">Applied AI</span>
+        <h3>Self-Defined AI Project</h3>
+        <p>
+          Independent AI project designed from scratch—currently being finalized and documented 
+          ahead of the oral exam discussion.
+        </p>
+        <div class="detail-block">
+          <strong>Status:</strong> Experimental setup active; full findings and architecture details coming soon.
         </div>
       </article>
 
